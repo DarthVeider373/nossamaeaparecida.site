@@ -286,7 +286,7 @@ cakto-upsell-buttons.cakto-overlay cakto-upsell-accept::part(button) {
       <!-- Botão real da Cakto, invisível, sobreposto exatamente nas 4 cartas.
            É ele quem recebe o toque de verdade: cobrança automática (cartão) ou checkout (pix) já ficam por conta do script da Cakto. -->
       <cakto-upsell-buttons class="cakto-overlay">
-        <cakto-upsell-accept id="cakto-accept-overlay" bg-color="#1FA85C" text-color="#ffffff" upsell-accept-url="/opnoto2" offer-id="3frqmv3" app-base-url="https://app.cakto.com.br" offer-type="upsell" upsell-reject-url="/opnds1-1">Descubra seu anjo da guarda</cakto-upsell-accept>
+        <cakto-upsell-accept id="cakto-accept-overlay" bg-color="#1FA85C" text-color="#ffffff" upsell-accept-url="/nsoto2" offer-id="3frqmv3" app-base-url="https://app.cakto.com.br" offer-type="upsell" upsell-reject-url="/nsds1-1">Descubra seu anjo da guarda</cakto-upsell-accept>
       </cakto-upsell-buttons>
     </div>
 
@@ -307,7 +307,7 @@ cakto-upsell-buttons.cakto-overlay cakto-upsell-accept::part(button) {
 
   <!-- Recusar: mesmo widget/link real de antes, só reposicionado -->
   <cakto-upsell-buttons>
-    <cakto-upsell-reject upsell-reject-url="/opnds1-1">Desculpe meu anjo da guarda, mas quero ficar sem proteção hoje</cakto-upsell-reject>
+    <cakto-upsell-reject upsell-reject-url="/nsds1-1">Desculpe meu anjo da guarda, mas quero ficar sem proteção hoje</cakto-upsell-reject>
   </cakto-upsell-buttons>
 
   <style>
@@ -328,7 +328,7 @@ cakto-upsell-buttons.cakto-overlay cakto-upsell-accept::part(button) {
 </div>
   <!-- Delay 7 minutos (420 segundos) -->
   <script>
-    const delaySegundos = 264;
+    const delaySegundos = 240;
 
     document.addEventListener("DOMContentLoaded", function () {
       const wrapper = document.getElementById('wrapper-botoes');

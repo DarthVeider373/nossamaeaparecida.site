@@ -18,7 +18,7 @@
   function isFunnelNav(u) {
     if (!u || !HOSTS[u.hostname]) return false;
     if (u.hostname === "pay.cakto.com.br") return true;
-    return /^\/(opnoto|opnds|obrigado)(\/|$)/.test(u.pathname);
+    return /^\/(opnoto|opnds|nsoto|nsds|obrigado)(\/|$)/.test(u.pathname);
   }
 
   function merge(urlStr, keys) {
