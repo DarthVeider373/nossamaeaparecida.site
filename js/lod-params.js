@@ -7,7 +7,7 @@
   ];
   var UTM_ONLY = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"];
   var ATTRS = ["upsell-accept-url", "upsell-reject-url"];
-  var HOSTS = { "despertarparaviver.online": 1, "www.despertarparaviver.online": 1, "nossamaeaparecida.site": 1, "www.nossamaeaparecida.site": 1, "pay.cakto.com.br": 1 };
+  var HOSTS = { "nossamaeaparecida.site": 1, "www.nossamaeaparecida.site": 1, "pay.cakto.com.br": 1 };
   var busy = false;
   var hrefGet = Object.getOwnPropertyDescriptor(URL.prototype, "href").get;
   var hrefSet = Object.getOwnPropertyDescriptor(URL.prototype, "href").set;
@@ -18,11 +18,13 @@
   function isFunnelNav(u) {
     if (!u || !HOSTS[u.hostname]) return false;
     if (u.hostname === "pay.cakto.com.br") return true;
-    return /^\/(opnoto|opnds|nsoto|nsds|obrigado)(\/|$)/.test(u.pathname);
+    return /^\/(nsoto|nsds)(\/|$)/.test(u.pathname);
   }
 
   function merge(urlStr, keys) {
     if (!urlStr) return urlStr;
+    // "members_area" is a Cakto keyword (redirect to the Cakto members area), not a URL.
+    if (String(urlStr).trim() === "members_area") return urlStr;
     try {
       var u = new URL(urlStr, window.location.href);
       var q = new URLSearchParams(window.location.search);
