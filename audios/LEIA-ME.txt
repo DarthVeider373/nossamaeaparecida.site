@@ -1,7 +1,9 @@
 Pasta dos audios proprios do app (MP3/M4A).
 
 Oracao Original de 1 minuto: salvar aqui como
-  /audios/oracao-original-1.m4a  ... /audios/oracao-original-9.m4a
+  /audios/oracao-original-1.mp3  ... /audios/oracao-original-9.mp3
 e preencher o campo url correspondente em entrar/index.html, em
-  fe.media.oracaoOriginal[n].url  ->  "/audios/oracao-original-1.m4a"
+  fe.media.oracaoOriginal[n].url  ->  "/audios/oracao-original-1.mp3"
 Enquanto o url estiver vazio, o slot fica oculto (aparece "Em breve" na tela Oracoes em Audio).
+
+(Os 9 MP3 enviados pelo Lord em 09/12 ainda nao chegaram ao ambiente do bot quando este arquivo foi atualizado.)
